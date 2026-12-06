@@ -1,0 +1,7 @@
+{
+    "Status": "Loss",
+    "GuessesUsed": "14/14",
+    "Word": "timesavers",
+    "Definition": "plural of timesaver",
+    "Date": "2026-11-30"
+}
